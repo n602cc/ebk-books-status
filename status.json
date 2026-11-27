@@ -1149,11 +1149,20 @@
    "price_gbp": 12.34,
    "price_checked_at": "2026-11-27T06:24:49+00:00",
    "price_prev_gbp": 14.24
+  },
+  {
+   "available": true,
+   "fails": 0,
+   "checked_at": "2026-11-27T06:27:12+00:00",
+   "reason": "in_stock_despatches_immediately",
+   "isbn": "9780241808054",
+   "price_gbp": 20.9,
+   "price_checked_at": "2026-11-27T06:27:12+00:00"
   }
  ],
  "summary": {
-  "total": 125,
-  "available": 125,
+  "total": 126,
+  "available": 126,
   "unavailable": 0,
   "errors": 1,
   "error_rate": 0.008,
